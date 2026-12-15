@@ -1,0 +1,37 @@
+{
+  "tool": "OrbitSplit",
+  "network": "stellar-testnet",
+  "invoice_id": "demo-invoice-001",
+  "memo_hash_sha256": "e887c76d8013684d03187dec553874c95b2f6538754371ce4e2dc14228c66d38",
+  "total_xlm": "25",
+  "payer": "GBUDMGLQVJVTF2MXDDWA77TZ5ECVG74DFTDXB63CUKOYARGLDRC3HM7W",
+  "tx_hash": "755b91d3eaafcd00c18a9a73e7db7de730069ca7b51849a98b69d27b437b7263",
+  "explorer": "https://stellar.expert/explorer/testnet/tx/755b91d3eaafcd00c18a9a73e7db7de730069ca7b51849a98b69d27b437b7263",
+  "ledger": 6257798,
+  "legs": [
+    {
+      "label": "creator",
+      "bps": 6000,
+      "amount_xlm": "15",
+      "destination": "GCF2IGG7T5OMPKPK7ABV2DDSIQWEPIDJVL2YEWEKD4P3RMAQZHWYV7AP",
+      "balance_delta_xlm": "15.0000000",
+      "verified": true
+    },
+    {
+      "label": "editor",
+      "bps": 2500,
+      "amount_xlm": "6.25",
+      "destination": "GCXL3X6ULBS773HN3S7ZG3YXJWW4SJBV4GBFLBR6CR6QDJTRCCEXKBQO",
+      "balance_delta_xlm": "6.2500000",
+      "verified": true
+    },
+    {
+      "label": "platform",
+      "bps": 1500,
+      "amount_xlm": "3.75",
+      "destination": "GCVPQM32CZ3UNSXZVO7KA46QNOFXEX6YYKWDWJEHOSYB45TBWCRCJFUG",
+      "balance_delta_xlm": "3.7500000",
+      "verified": true
+    }
+  ]
+}
